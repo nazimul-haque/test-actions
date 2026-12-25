@@ -6,7 +6,8 @@ jobs:
   ssh-session:
     runs-on: ubuntu-latest
     steps:
-      - name: Setup tmate session
-        uses: mxschmitt/action-tmate@v3
+      - name: Setup upterm session
+        uses: owenthereal/action-upterm@v2
         with:
           limit-access-to-actor: true
+          full-access: true
